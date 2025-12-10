@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Movies & Games</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin: 20px auto;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .title {
+            font-size: 22px;
+            margin: 10px 0;
+            color: #444;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .rating {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #ff9800;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My Favorite Movies & Games</h1>
+
+    <!-- Movie / Game 1 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/300x180" alt="Movie Poster">
+        <div class="title">Movie / Game Title 1</div>
+        <div class="description">
+            A short description about why you like this movie or game.
+        </div>
+        <div class="rating">⭐ 9/10</div>
+    </div>
+
+    <!-- Movie / Game 2 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/300x180" alt="Movie Poster">
+        <div class="title">Movie / Game Title 2</div>
+        <div class="description">
+            Write something interesting about it here.
+        </div>
+        <div class="rating">⭐ 8/10</div>
+    </div>
+
+    <!-- Movie / Game 3 -->
+    <div class="card">
+        <img src="https://via.placeholder.com/300x180" alt="Movie Poster">
+        <div class="title">Movie / Game Title 3</div>
+        <div class="description">
+            Another small description goes here.
+        </div>
+        <div class="rating">⭐ 9.5/10</div>
+    </div>
+
+</body>
+</html>
